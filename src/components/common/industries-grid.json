@@ -1,0 +1,29 @@
+{
+  "collectionName": "components_common_industries_grids",
+  "info": {
+    "displayName": "Industries Grid",
+    "description": "Grid of industry cards with icons"
+  },
+  "attributes": {
+    "eyebrow": {
+      "type": "string"
+    },
+    "heading": {
+      "type": "string",
+      "required": true
+    },
+    "subheading": {
+      "type": "text"
+    },
+    "showAllIndustries": {
+      "type": "boolean",
+      "default": true
+    },
+    "buttonText": {
+      "type": "string"
+    },
+    "buttonUrl": {
+      "type": "string"
+    }
+  }
+}

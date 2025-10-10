@@ -1,0 +1,81 @@
+{
+  "kind": "collectionType",
+  "collectionName": "rfq_submissions",
+  "info": {
+    "singularName": "rfq-submission",
+    "pluralName": "rfq-submissions",
+    "displayName": "RFQ Submissions"
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "attributes": {
+    "name": {
+      "type": "string",
+      "required": true
+    },
+    "company": {
+      "type": "string",
+      "required": true
+    },
+    "email": {
+      "type": "email",
+      "required": true
+    },
+    "phone": {
+      "type": "string"
+    },
+    "industry": {
+      "type": "enumeration",
+      "enum": [
+        "Defense",
+        "Federal",
+        "OEM",
+        "Commercial",
+        "Other"
+      ],
+      "default": "OEM"
+    },
+    "productType": {
+      "type": "string"
+    },
+    "quantity": {
+      "type": "integer"
+    },
+    "specs": {
+      "type": "text"
+    },
+    "deliveryTimeline": {
+      "type": "enumeration",
+      "enum": [
+        "ASAP",
+        "TwoToFourWeeks",
+        "Flexible"
+      ],
+      "default": "Flexible"
+    },
+    "attachments": {
+      "type": "media",
+      "multiple": true,
+      "allowedTypes": [
+        "files",
+        "images"
+      ]
+    },
+    "notes": {
+      "type": "text"
+    },
+    "honeypot": {
+      "type": "string"
+    },
+    "spamScore": {
+      "type": "float"
+    },
+    "ip": {
+      "type": "string"
+    },
+    "userAgent": {
+      "type": "text"
+    }
+  }
+}

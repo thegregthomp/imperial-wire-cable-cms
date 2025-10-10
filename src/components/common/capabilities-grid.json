@@ -1,0 +1,21 @@
+{
+  "collectionName": "components_common_capabilities_grids",
+  "info": {
+    "displayName": "Capabilities Grid",
+    "description": "Grid of capability cards"
+  },
+  "attributes": {
+    "heading": {
+      "type": "string",
+      "required": true
+    },
+    "subheading": {
+      "type": "text"
+    },
+    "capabilities": {
+      "type": "component",
+      "repeatable": true,
+      "component": "common.value-prop"
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "kind": "singleType",
+  "collectionName": "capabilities_single_page",
+  "info": {
+    "singularName": "capabilities-page",
+    "pluralName": "capabilities-pages",
+    "displayName": "Capabilities"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "attributes": {
+    "contentBlocks": {
+      "type": "dynamiczone",
+      "components": [
+        "common.hero",
+        "common.text-content",
+        "common.features-section",
+        "common.content-with-image",
+        "common.capabilities-grid",
+        "common.cta-strip",
+        "common.team-section",
+        "common.industries-grid"
+      ]
+    },
+    "seo": {
+      "type": "component",
+      "repeatable": false,
+      "component": "common.seo"
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "collectionName": "components_common_contact_forms",
+  "info": {
+    "displayName": "Contact Form",
+    "description": "Contact form with contact information and message form"
+  },
+  "attributes": {
+    "phone": {
+      "type": "string",
+      "required": true
+    },
+    "phoneDisplay": {
+      "type": "string",
+      "required": true
+    },
+    "email": {
+      "type": "string",
+      "required": true
+    },
+    "address": {
+      "type": "text",
+      "required": true
+    },
+    "businessHours": {
+      "type": "text",
+      "required": true
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "collectionName": "components_common_heroes",
+  "info": {
+    "displayName": "Hero"
+  },
+  "attributes": {
+    "layout": {
+      "type": "enumeration",
+      "enum": ["centered", "sideImage"],
+      "default": "centered"
+    },
+    "eyebrow": {
+      "type": "string"
+    },
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "subtitle": {
+      "type": "text"
+    },
+    "primaryCtaText": {
+      "type": "string"
+    },
+    "primaryCtaUrl": {
+      "type": "string"
+    },
+    "secondaryCtaText": {
+      "type": "string"
+    },
+    "secondaryCtaUrl": {
+      "type": "string"
+    },
+    "backgroundImage": {
+      "type": "media",
+      "multiple": false,
+      "required": false,
+      "allowedTypes": ["images"]
+    }
+  }
+}

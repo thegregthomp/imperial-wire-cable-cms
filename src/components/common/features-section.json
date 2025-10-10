@@ -1,0 +1,42 @@
+{
+  "collectionName": "components_common_features_sections",
+  "info": {
+    "displayName": "Features Section",
+    "description": "A section with heading, subheading, and feature cards"
+  },
+  "attributes": {
+    "heading": {
+      "type": "string",
+      "required": false
+    },
+    "subheading": {
+      "type": "text"
+    },
+    "backgroundColor": {
+      "type": "enumeration",
+      "enum": ["white", "gray", "dark"],
+      "default": "white"
+    },
+    "columns": {
+      "type": "enumeration",
+      "enum": ["3", "4"],
+      "default": "3",
+      "required": true
+    },
+    "featureTitleSize": {
+      "type": "enumeration",
+      "enum": ["xl", "2xl", "3xl"],
+      "default": "3xl"
+    },
+    "contentAlignment": {
+      "type": "enumeration",
+      "enum": ["left", "center"],
+      "default": "center"
+    },
+    "features": {
+      "type": "component",
+      "repeatable": true,
+      "component": "common.value-prop"
+    }
+  }
+}

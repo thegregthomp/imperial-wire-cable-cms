@@ -1,0 +1,30 @@
+{
+  "kind": "singleType",
+  "collectionName": "industry_cta",
+  "info": {
+    "singularName": "industry-cta",
+    "pluralName": "industry-ctas",
+    "displayName": "Industry CTA",
+    "description": "Call-to-action section displayed on all industry pages"
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "attributes": {
+    "heading": {
+      "type": "string",
+      "required": true
+    },
+    "description": {
+      "type": "text"
+    },
+    "buttonText": {
+      "type": "string",
+      "required": true
+    },
+    "buttonUrl": {
+      "type": "string",
+      "required": true
+    }
+  }
+}

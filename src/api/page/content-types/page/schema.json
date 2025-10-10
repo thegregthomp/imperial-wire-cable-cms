@@ -1,0 +1,44 @@
+{
+  "kind": "collectionType",
+  "collectionName": "pages",
+  "info": {
+    "singularName": "page",
+    "pluralName": "pages",
+    "displayName": "Pages",
+    "description": "Flexible page builder with dynamic content blocks"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "attributes": {
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "slug": {
+      "type": "uid",
+      "targetField": "title",
+      "required": true,
+      "unique": true
+    },
+    "contentBlocks": {
+      "type": "dynamiczone",
+      "components": [
+        "common.hero",
+        "common.features-section",
+        "common.text-content",
+        "common.industries-grid",
+        "common.team-section",
+        "common.content-with-image",
+        "common.capabilities-grid",
+        "common.cta-strip",
+        "common.contact-form"
+      ]
+    },
+    "seo": {
+      "type": "component",
+      "repeatable": false,
+      "component": "common.seo"
+    }
+  }
+}
